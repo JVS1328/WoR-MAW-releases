@@ -1,4 +1,4 @@
-**__Version 1.5.6__**
-- Updated for the War of Rights patch of December 11, 2026 (game build 27321723): the game's item data now matches the new patch (its version check and the two new candy-cane items), and the third-person animations keep the patch's new short-sword moves
-- Nothing else changed: only two small files download
+**__Version 1.5.7__**
+- Updated for the game's second patch of December 11, 2026 (game build 27324855): it added a spectator count to the TAB scoreboard, and MAW's scoreboard is now rebuilt on the new one so the count shows
+- Nothing else changed: one small file downloads
 - If you see Civil War weapons or uniforms after the patch, open the Mod Manager and make sure MAW is enabled
