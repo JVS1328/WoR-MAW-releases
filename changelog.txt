@@ -1,4 +1,5 @@
-**__Version 1.5.7__**
-- Updated for the game's second patch of December 11, 2026 (game build 27324855): it added a spectator count to the TAB scoreboard, and MAW's scoreboard is now rebuilt on the new one so the count shows
-- Nothing else changed: one small file downloads
-- If you see Civil War weapons or uniforms after the patch, open the Mod Manager and make sure MAW is enabled
+**__Version 1.5.8__**
+- Updated for the game's patch of December 15, 2026 (game build 27414083): it changed the TAB scoreboard again, and MAW's scoreboard is rebuilt on the new one so it keeps working
+- Fixed: since 1.5.7 the scoreboard showed U.S. sergeants' and corporals' badges for the Mexican side; the Mexican badges are back
+- The loading-screen tips include the patch's new and reworded tips; its two new tips about rifle sights are rewritten for the mod (the arms of 1846-48 have fixed sights, and the Lorenz item is a smoothbore musket here)
+- Nothing else changed: two files download (about 87 MB)
